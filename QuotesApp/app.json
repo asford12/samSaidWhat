@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "Quotes App",
+    "slug": "quotes-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourcompany.quotesapp",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSContactsUsageDescription": "This app needs access to your contacts to share quotes with friends.",
+        "NSUserTrackingUsageDescription": "This identifier will be used to deliver personalized content to you."
+      }
+    },
+    "android": {
+      "package": "com.yourcompany.quotesapp",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "scheme": "quotesapp",
+    "extra": {
+      "eas": {
+        "projectId": "your-project-id-here"
+      }
+    }
+  }
+}
